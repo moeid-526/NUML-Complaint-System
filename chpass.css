@@ -1,0 +1,115 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  background-color: #f0f0f0;
+}
+
+/* Change Password Section */
+.change-password-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url('numl.jpg') no-repeat center center/cover;
+}
+
+.change-password-container {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 30px 40px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.change-password-content h1 {
+  color: #fff;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.change-password-content p {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+#changePasswordForm .input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-size: 1rem;
+  color: #fff;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  margin: 13px;
+  margin-top: -3px;
+  margin-bottom: -3px;
+}
+
+.input-box i {
+  position: absolute;
+  left: 10px;
+  color: #0077cc;
+}
+
+/* Change Button */
+.change-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #0077cc;
+  color: #fff;
+  border: none;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.change-btn:hover {
+  background-color: #005fa3;
+}
+
+/* Back to Login Link */
+.back-to-login {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.back-to-login p {
+  color: #fff;
+  font-size: 1rem;
+}
+
+.back-to-login a {
+  color: #ff9900;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-to-login a:hover {
+  text-decoration: underline;
+}

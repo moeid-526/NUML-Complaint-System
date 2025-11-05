@@ -1,0 +1,135 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Header Styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #004466;
+    color: #fff;
+}
+
+
+/* Main Content */
+main {
+    padding: 2rem;
+}
+
+#complaints-section {
+    margin-top: 1rem;
+    background-color: #d9eafc;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Complaints Container */
+#complaints-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.complaint {
+    padding: 1rem;
+    border-radius: 5px;
+    background-color: #fff;
+
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.complaint h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #004466;
+}
+
+.complaint p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+
+.navbar .logo img {
+    height: 50px;
+    margin-right: 20px;
+    border-radius: 50%; 
+    border: 3px solid #fff;
+}
+
+.navbar .logo{
+    display: flex;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.nav-links li a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* Footer Styles */
+.footer {
+    background-color: #004466;
+    color: #fff;
+    text-align: center;
+    padding: 10px 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer .container p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.complaint {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.complaint h3 {
+    margin-top: 0;
+}
+
+.delete-btn {
+    display: inline-block;
+    background-color: #ff4d4d;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}

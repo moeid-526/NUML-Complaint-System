@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up - NUML CMS</title>
+  <link rel="stylesheet" href="loginsignup.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Sign-Up Section -->
+  <section class="login-section">
+    <div class="login-container">
+      <div class="login-content">
+        <h1>Create an Account</h1>
+        <p>Sign up to access the NUML CMS platform.</p>
+        <form action="#" method="POST" class="login-form">
+          <div class="input-group">
+            <label for="fullname">Full Name</label>
+            <div class="input-box">
+              <i class="fas fa-user"></i>
+              <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="email">Email</label>
+            <div class="input-box">
+              <i class="fas fa-envelope"></i>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="password">Password</label>
+            <div class="input-box">
+              <i class="fas fa-lock"></i>
+              <input type="password" id="password" name="password" placeholder="Create a password"
+                autocomplete="current-password" required />
+            </div>
+          </div>
+          <!-- Dropdown for Role Selection -->
+          <div class="input-group">
+            <label for="role">Select Role</label>
+            <div class="input-box">
+              <i class="fas fa-user-tag"></i>
+              <select id="role" name="role" required>
+                <option value="student">Student</option>
+                <option value="admin">Admin</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="login-btn" id="submit">Sign Up</button>
+        </form>
+        <div class="signup">
+          <p>
+            Already have an account? <a href="cmslogin.html">Login here</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script type="module" src="cmssignup.js"></script>
+
+</body>
+
+</html>

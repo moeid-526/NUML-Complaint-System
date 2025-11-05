@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity - NUML CMS</title>
+  <link rel="stylesheet" href="cmsactivity.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.8.1/dist/web3.min.js"></script>
+</head>
+<body>
+
+  <!-- Activity Section -->
+  <section class="activity-section">
+    <div class="activity-container">
+      <div class="activity-content">
+        <h1>Recent Activities</h1>
+        <p>Store and generate activity logs below.</p>
+
+        <!-- Activity Log -->
+        <div class="activity-log">
+          <ul id="activity-list">
+            <!-- Log items will be dynamically added here -->
+          </ul>
+        </div>
+
+        <!-- Buttons -->
+        <button id="store-logs" class="store-btn">Store Logs</button>
+        <button id="generate-logs" class="generate-btn">Generate Logs</button>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="cmsactivity.js"></script>
+  <script src="logger.js"></script>
+
+</body>
+</html>

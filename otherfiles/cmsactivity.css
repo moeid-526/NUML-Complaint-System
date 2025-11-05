@@ -1,0 +1,134 @@
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f0f0f0;
+}
+
+/* Activity Section */
+.activity-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('trees.jpg') no-repeat center center/cover; /* Replace with your image */
+}
+
+.activity-container {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.activity-content h1 {
+    color: #fff;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.activity-content p {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Activity Log */
+.activity-log ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.activity-log li {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.activity-log .activity-time {
+    font-weight: bold;
+    color: #ff9900;
+}
+
+.activity-log .activity-description {
+    font-style: italic;
+    color: #ccc;
+}
+
+/* Buttons */
+.store-btn, .generate-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #0077cc;
+    color: #fff;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.store-btn:hover, .generate-btn:hover {
+    background-color: #005fa3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .activity-container {
+        padding: 30px;
+    }
+
+    .activity-content h1 {
+        font-size: 2rem;
+    }
+
+    .activity-content p {
+        font-size: 1rem;
+    }
+
+    .activity-log li {
+        font-size: 1rem;
+    }
+
+    .store-btn, .generate-btn {
+        font-size: 1rem;
+    }
+}
+
+/* CSS for the activity log container */
+.activity-log {
+    max-height: 400px; /* Set the height you want for the section */
+    overflow-y: auto; /* Enable vertical scrolling */
+    border: 1px solid #ddd; /* Optional: add a border for better visibility */
+    padding: 10px; /* Optional: add padding for spacing */
+    background-color: rgba(255, 255, 255, 0.1); /* Optional: set a background color */
+    margin-top: 20px; /* Add some space above the logs */
+}
+
+/* Style for the activity list */
+#activity-list {
+    list-style: none; /* Remove bullet points */
+    padding: 0;
+    margin: 0;
+}
+
+#activity-list li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd; /* Optional: separate log entries */
+}
+
+#activity-list li:last-child {
+    border-bottom: none; /* Remove border for the last item */
+}

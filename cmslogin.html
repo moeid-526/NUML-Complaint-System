@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - NUML CMS</title>
+  <link rel="stylesheet" href="loginsignup.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+  <!-- Login Section -->
+  <section class="login-section">
+    <div class="login-container">
+      <div class="login-content">
+        <h1>Welcome Back!</h1>
+        <p>Please login to your account to continue.</p>
+        <form action="#" method="POST" class="login-form">
+          <div class="input-group">
+            <label for="email">Email</label>
+            <div class="input-box">
+              <i class="fas fa-envelope"></i>
+              <input type="text" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="password">Password</label>
+            <div class="input-box">
+              <i class="fas fa-lock"></i>
+              <input type="password" id="password" name="password" placeholder="Enter your password" required autocomplete="current-password">
+            </div>
+          </div>
+          <!-- Role Dropdown -->
+          <div class="input-group">
+            <label for="role">Select Role</label>
+            <div class="input-box">
+              <i class="fas fa-user-tag"></i>
+              <select id="role" name="role" required>
+                <option value="" disabled selected>Select your role</option>
+                <option value="admin">Admin</option>
+                <option value="student">Student</option>
+              </select>
+            </div>
+          </div>
+          <div class="forgot-password">
+            <a href="chpass.html">Change Password?</a>
+          </div>
+          <button type="submit" class="login-btn">Login</button>
+        </form>
+        <div class="signup">
+          <p>Don't have an account? <a href="cmssignup.html">Sign up here</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script type="module" src="cmslogin.js"></script>
+
+</body>
+</html>

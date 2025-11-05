@@ -1,0 +1,157 @@
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f0f0f0;
+  }
+  
+  /* Login Section */
+  .login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('numl.jpg') no-repeat center center/cover;
+  }
+  
+  .login-container {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 30px 40px;  /* Reduced top and bottom padding */
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;  /* Margin from top */
+    margin-bottom: 50px;  /* Margin from bottom */
+    height: auto;  /* Allow the container height to adjust based on content */
+  }
+  .login-content h1 {
+    color: #fff;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    margin-top: -1px;
+  }
+  
+  .login-content p {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+  }
+  
+  .login-form .input-group {
+    margin-bottom: 20px;
+  }
+  
+  .input-group label {
+    font-size: 1rem;
+    color: #fff;
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .input-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 10px;
+  }
+  
+  .input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    margin: 13px;
+    margin-top: -3px;
+    margin-bottom: -3px;
+  }
+
+  .input-box i {
+    position: absolute;
+    left: 10px;
+    color: #0077cc;
+  }
+  
+  /* Forgot Password Link */
+  .forgot-password {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .forgot-password a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  
+  .forgot-password a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Login Button */
+  .login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #0077cc;
+    color: #fff;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .login-btn:hover {
+    background-color: #005fa3;
+  }
+  
+  /* Sign Up Link */
+  .signup {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: -10px;
+  }
+  
+  .signup p {
+    color: #fff;
+    font-size: 1rem;
+  }
+  
+  .signup a {
+    color: #ff9900;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .signup a:hover {
+    text-decoration: underline;
+  }
+  
+
+  /* Styling for the select dropdown */
+.input-box select {
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  margin: 13px;
+  margin-top: -3px;
+  margin-bottom: -3px;
+  background-color: #fff;
+  color: #333;
+}
+
+.input-box select:focus {
+  border-color: #0077cc;
+}
+
+  

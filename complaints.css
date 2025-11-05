@@ -1,0 +1,126 @@
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f0f0f0;
+}
+
+/* Complaints Section */
+.complaints-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 125vh;
+    background: url('numl.jpg') no-repeat center center/cover; /* Background Image */
+}
+
+.complaints-container {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.complaints-content h1 {
+    color: #fff;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 1rem;
+    color: #fff;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.input-box input,
+.input-box select,
+.text-box textarea {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    margin: 8px;
+    margin-top: -3px;
+    margin-bottom: -3px;
+    
+}
+
+.input-box i {
+    position: absolute;
+    left: 10px;
+    color: #0077cc;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.complaint-btn,
+.reset-btn, .logout-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #0077cc;
+    color: #fff;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.complaint-btn:hover {
+    background-color: #005fa3;
+}
+
+.reset-btn {
+    background-color: #ff4040;
+    margin-top: 10px;
+}
+
+.logout-btn{
+    margin-top: 10px;
+    background-color: rgb(170, 187, 12);
+}
+
+.reset-btn:hover {
+    background-color: #e63946;
+}
+
+.text-box{
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 10px;
+
+}
+
+.text-box i{
+    position: absolute;
+    left: 10px;
+    color: #0077cc;
+    padding-bottom: 81px;
+}
